@@ -1,0 +1,195 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "build_id": "kEy6VrHItwQU",
+    "tag": "4.8.0",
+    "manifests": [
+      {
+        "category_id": "10049",
+        "category_name": "正式环境-游戏包体",
+        "manifest": {
+          "id": "manifest_eb758ae7d828cb30_c8c6f4e5c58c2fb5135fac24c535a4ca",
+          "checksum": "c8c6f4e5c58c2fb5135fac24c535a4ca",
+          "compressed_size": "7876872",
+          "uncompressed_size": "15370043"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "matching_field": "game",
+        "stats": {
+          "compressed_size": "103603494900",
+          "uncompressed_size": "106181937627",
+          "file_count": "11794",
+          "chunk_count": "96416"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "103369654912",
+          "uncompressed_size": "105947866627",
+          "file_count": "11794",
+          "chunk_count": "96175"
+        }
+      },
+      {
+        "category_id": "10050",
+        "category_name": "正式环境-中文语音包",
+        "manifest": {
+          "id": "manifest_8f3663b4d5079e52_bab92492677e569b02b055697b70127b",
+          "checksum": "bab92492677e569b02b055697b70127b",
+          "compressed_size": "872219",
+          "uncompressed_size": "1669295"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "matching_field": "zh-cn",
+        "stats": {
+          "compressed_size": "12843134324",
+          "uncompressed_size": "12862620320",
+          "file_count": "354",
+          "chunk_count": "11144"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "12843131860",
+          "uncompressed_size": "12862620144",
+          "file_count": "354",
+          "chunk_count": "10968"
+        }
+      },
+      {
+        "category_id": "10051",
+        "category_name": "正式环境-英语语音包",
+        "manifest": {
+          "id": "manifest_d9e015ff7edcdd86_611b22cff256592b2c4206d39d16a10d",
+          "checksum": "611b22cff256592b2c4206d39d16a10d",
+          "compressed_size": "1063299",
+          "uncompressed_size": "2021793"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "matching_field": "en-us",
+        "stats": {
+          "compressed_size": "15632048945",
+          "uncompressed_size": "15724481953",
+          "file_count": "354",
+          "chunk_count": "13577"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "15632046481",
+          "uncompressed_size": "15724481777",
+          "file_count": "354",
+          "chunk_count": "13401"
+        }
+      },
+      {
+        "category_id": "10052",
+        "category_name": "正式环境-日语语音包",
+        "manifest": {
+          "id": "manifest_239bd781a34f6047_aa0238e245201ac7a8d1031ac120168b",
+          "checksum": "aa0238e245201ac7a8d1031ac120168b",
+          "compressed_size": "1090568",
+          "uncompressed_size": "2073485"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "matching_field": "ja-jp",
+        "stats": {
+          "compressed_size": "15929142163",
+          "uncompressed_size": "16132536908",
+          "file_count": "354",
+          "chunk_count": "13931"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "15928837707",
+          "uncompressed_size": "16132234762",
+          "file_count": "354",
+          "chunk_count": "13754"
+        }
+      },
+      {
+        "category_id": "10053",
+        "category_name": "正式环境-韩语语音包",
+        "manifest": {
+          "id": "manifest_101eedcb355f8961_b2a34cafe5e31205d1c25f1f46787988",
+          "checksum": "b2a34cafe5e31205d1c25f1f46787988",
+          "compressed_size": "886720",
+          "uncompressed_size": "1695067"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+          "url_suffix": ""
+        },
+        "matching_field": "ko-kr",
+        "stats": {
+          "compressed_size": "12803183128",
+          "uncompressed_size": "13042486628",
+          "file_count": "354",
+          "chunk_count": "11337"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "12803180664",
+          "uncompressed_size": "13042486452",
+          "file_count": "354",
+          "chunk_count": "11161"
+        }
+      }
+    ]
+  }
+}
