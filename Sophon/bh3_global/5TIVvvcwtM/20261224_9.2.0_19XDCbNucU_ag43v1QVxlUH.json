@@ -1,0 +1,84 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "build_id": "NRh73gN78Rct",
+    "tag": "9.2.0",
+    "manifests": [
+      {
+        "category_id": "10177",
+        "category_name": "【新】【GLB】游戏资源-外网",
+        "manifest": {
+          "id": "manifest_03f321a008176bd4_e253a8c926ee974eea5192a477e25398",
+          "checksum": "e253a8c926ee974eea5192a477e25398",
+          "compressed_size": "106480",
+          "uncompressed_size": "210814"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchglb.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/NRh73gN78Rct",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchglb.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/NRh73gN78Rct",
+          "url_suffix": ""
+        },
+        "matching_field": "game",
+        "stats": {
+          "compressed_size": "894305243",
+          "uncompressed_size": "1436447981",
+          "file_count": "273",
+          "chunk_count": "1308"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "888938218",
+          "uncompressed_size": "1421356892",
+          "file_count": "273",
+          "chunk_count": "1300"
+        }
+      },
+      {
+        "category_id": "10182",
+        "category_name": "【GLB】ASB-外网",
+        "manifest": {
+          "id": "manifest_9571a9a68ff9ec91_b97e1d3fbe9ee2337acf4a1e5436e929",
+          "checksum": "b97e1d3fbe9ee2337acf4a1e5436e929",
+          "compressed_size": "2423267",
+          "uncompressed_size": "4519168"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchglb.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/NRh73gN78Rct",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchglb.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/NRh73gN78Rct",
+          "url_suffix": ""
+        },
+        "matching_field": "asb",
+        "stats": {
+          "compressed_size": "32613117473",
+          "uncompressed_size": "35772127324",
+          "file_count": "858",
+          "chunk_count": "30541"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "32587935024",
+          "uncompressed_size": "35746580967",
+          "file_count": "858",
+          "chunk_count": "30512"
+        }
+      }
+    ]
+  }
+}

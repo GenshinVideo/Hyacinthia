@@ -1,0 +1,84 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "build_id": "WPCIXltrimmP",
+    "tag": "9.2.0",
+    "manifests": [
+      {
+        "category_id": "10174",
+        "category_name": "【新】【JP】游戏资源-外网",
+        "manifest": {
+          "id": "manifest_26cc45c169cde173_9b27d59b93ae692f52f61df359833470",
+          "checksum": "9b27d59b93ae692f52f61df359833470",
+          "compressed_size": "110888",
+          "uncompressed_size": "218465"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchjp.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/WPCIXltrimmP",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchjp.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/WPCIXltrimmP",
+          "url_suffix": ""
+        },
+        "matching_field": "game",
+        "stats": {
+          "compressed_size": "951536072",
+          "uncompressed_size": "1486100979",
+          "file_count": "271",
+          "chunk_count": "1361"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "946169047",
+          "uncompressed_size": "1471009890",
+          "file_count": "271",
+          "chunk_count": "1353"
+        }
+      },
+      {
+        "category_id": "10179",
+        "category_name": "【JP】ASB-外网",
+        "manifest": {
+          "id": "manifest_fe0fa61a2ae4fa47_cdf107acfff43615adb88a895cb185ac",
+          "checksum": "cdf107acfff43615adb88a895cb185ac",
+          "compressed_size": "2348274",
+          "uncompressed_size": "4374247"
+        },
+        "chunk_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchjp.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/WPCIXltrimmP",
+          "url_suffix": ""
+        },
+        "manifest_download": {
+          "encryption": 0,
+          "password": "",
+          "compression": 1,
+          "url_prefix": "https://autopatchjp.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/WPCIXltrimmP",
+          "url_suffix": ""
+        },
+        "matching_field": "asb",
+        "stats": {
+          "compressed_size": "31561169280",
+          "uncompressed_size": "34632679537",
+          "file_count": "835",
+          "chunk_count": "29559"
+        },
+        "deduplicated_stats": {
+          "compressed_size": "31540199981",
+          "uncompressed_size": "34611404980",
+          "file_count": "835",
+          "chunk_count": "29538"
+        }
+      }
+    ]
+  }
+}
